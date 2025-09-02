@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>راه‌شناس | تحلیل استعداد بر اساس تولد</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f9f9f9; direction: rtl; text-align: right; }
+        input, select, button { padding: 10px; margin: 5px 0; width: 100%; }
+        .result { margin-top: 20px; background: #fff; padding: 15px; border-radius: 5px; box-shadow: 0 0 10px #ddd; }
+    </style>
+</head>
+<body>
+    <h1>🔢 راه‌شناس</h1>
+    <p>نام، تاریخ تولد و محل تولد را وارد کنید تا استعداد، محیط رشد و عدد نگرش شما تحلیل شود.</p>
+
+    <label>نام:</label>
+    <input type="text" id="name">
+
+    <label>روز تولد:</label>
+    <input type="number" id="day" min="1" max="31">
+
+    <label>ماه تولد (شمسی):</label>
+    <select id="month">
+        <option value="1">فروردین</option>
+        <option value="2">اردیبهشت</option>
+        <option value="3">خرداد</option>
+        <option value="4">تیر</option>
+        <option value="5">مرداد</option>
+        <option value="6">شهریور</option>
+        <option value="7">مهر</option>
+        <option value="8">آبان</option>
+        <option value="9">آذر</option>
+        <option value="10">دی</option>
+        <option value="11">بهمن</option>
+        <option value="12">اسفند</option>
+    </select>
+
+    <label>محل تولد:</label>
+    <select id="birthplace">
+        <option value="iran">ایران</option>
+        <option value="other">خارج از ایران</option>
+    </select>
+
+    <button onclick="analyze()">تحلیل کن</button>
+
+    <div id="result" class="result" style="display:none;"></div>
+
+    <script src="assets/main.js"></script>
+</body>
+</html>
